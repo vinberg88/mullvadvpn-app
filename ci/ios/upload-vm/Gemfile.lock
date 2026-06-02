@@ -157,7 +157,7 @@ GEM
       mutex_m
     jmespath (1.6.2)
     json (2.16.0)
-    jwt (2.10.2)
+    jwt (2.10.3)
       base64
     logger (1.7.0)
     mini_magick (4.13.2)
@@ -218,7 +218,7 @@ PLATFORMS
   ruby
 
 DEPENDENCIES
-  fastlane
+  fastlane (~> 2.220)
 
 BUNDLED WITH
    2.1.4
